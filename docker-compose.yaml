@@ -8,3 +8,10 @@ services:
       - 8235:8233
     volumes:
       - ./.docker/temporal/init.d:/docker-entrypoint-initdb.d
+  temporal-ui-proxy:
+    image: nginx:alpine
+    container_name: temporal-ui-proxy
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro

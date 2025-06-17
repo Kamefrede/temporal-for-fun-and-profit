@@ -74,4 +74,36 @@
   margin: 0 auto;
   text-align: center;
   height: 100vh;
+
+  background: radial-gradient(600px circle at 90% 10%,
+        #2E3E60 0%,
+        #1C2B45 60%,
+        #0F1828 100%), #0F1828;
+}
+
+li::marker {
+  color: var(--color-primary-500);
+  font-size: 1.2em;
+}
+
+ul > li::marker {
+  content: "• ";
+}
+
+ul>li>ul>li::marker {
+  color: var(--color-accent-200);
+  content: "→ ";
+}
+
+ul > li {
+  color: var(--color-neutral-50)
+}
+
+ul > li > ul > li {
+  color: var(--color-neutral-100)
+}
+
+.code-wrapper {
+  height:480px;
+  font-size: 0.39em !important;
 }
